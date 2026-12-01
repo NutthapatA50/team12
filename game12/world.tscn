@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://6o7fxp26ru0v"]
 
 [ext_resource type="Script" uid="uid://blgyhxrk1788f" path="res://world.gd" id="1_f3sb7"]
+[ext_resource type="Texture2D" uid="uid://cvuwwjs7q0hx6" path="res://img/SCENE.jpg" id="2_fj7yv"]
 
-[node name="World" type="Node2D" unique_id=1137961271]
+[node name="MyWorld" type="Node2D" unique_id=1137961271]
 script = ExtResource("1_f3sb7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1597890546]
+texture = ExtResource("2_fj7yv")
 centered = false
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1596799062]
