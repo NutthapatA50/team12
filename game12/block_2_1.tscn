@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bp3n3ivev7mw8"]
+
+[ext_resource type="PackedScene" uid="uid://ceb450y715jhp" path="res://block_2.tscn" id="res://block_2.tscn"]
+
+[node name="BLOCK2-1" unique_id=1239789849 instance=ExtResource("res://block_2.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+rotation = 3.1415927

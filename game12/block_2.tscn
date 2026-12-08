@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ceb450y715jhp"]
+
+[ext_resource type="Texture2D" uid="uid://c30yumhr5lu6x" path="res://img/block2.png" id="2_kmec8"]
+[ext_resource type="PackedScene" uid="uid://cdrr187jbafky" path="res://block_1.tscn" id="res://block_1.tscn"]
+
+[node name="BLOCK2" unique_id=1239789849 instance=ExtResource("res://block_1.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+texture = ExtResource("2_kmec8")

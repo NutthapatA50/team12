@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cdrr187jbafky"]
+
+[ext_resource type="Script" uid="uid://dpmnvvueq7tvt" path="res://block_1.gd" id="2_qu44c"]
+[ext_resource type="Texture2D" uid="uid://cvu61f7qyvxnj" path="res://img/block1.png" id="3_y51uu"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[node name="BLOCK1" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(79, -5)
+script = ExtResource("2_qu44c")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_y51uu")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+position = Vector2(0.5, -3.5)

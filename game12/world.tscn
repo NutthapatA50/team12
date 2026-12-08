@@ -1,14 +1,20 @@
 [gd_scene format=3 uid="uid://6o7fxp26ru0v"]
 
-[ext_resource type="Script" uid="uid://blgyhxrk1788f" path="res://world.gd" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://blgyhxrk1788f" path="res://myworld.gd" id="1_f3sb7"]
 [ext_resource type="Texture2D" uid="uid://cvuwwjs7q0hx6" path="res://img/SCENE.jpg" id="2_fj7yv"]
+[ext_resource type="PackedScene" uid="uid://cdrr187jbafky" path="res://block_1.tscn" id="res://block_1.tscn"]
+[ext_resource type="PackedScene" uid="uid://b7wvaa54aige3" path="res://block_1_2.tscn" id="res://block_1_2.tscn"]
+[ext_resource type="PackedScene" uid="uid://c4r1qyg17x2h1" path="res://block_1_3.tscn" id="res://block_1_3.tscn"]
+[ext_resource type="PackedScene" uid="uid://cbhs2v2cryo1n" path="res://block_1_4.tscn" id="res://block_1_4.tscn"]
+[ext_resource type="PackedScene" uid="uid://ceb450y715jhp" path="res://block_2.tscn" id="res://block_2.tscn"]
+[ext_resource type="PackedScene" uid="uid://bp3n3ivev7mw8" path="res://block_2_1.tscn" id="res://block_2_1.tscn"]
 [ext_resource type="PackedScene" uid="uid://4l0ehwgcfa2b" path="res://hacker.tscn" id="res://hacker.tscn"]
 
 [node name="MyWorld" type="Node2D" unique_id=1137961271]
 script = ExtResource("1_f3sb7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1597890546]
-position = Vector2(0, -70)
+position = Vector2(0, -80)
 scale = Vector2(0.14, 0.14)
 texture = ExtResource("2_fj7yv")
 centered = false
@@ -22,4 +28,22 @@ theme_override_font_sizes/font_size = 64
 text = "ラベル"
 
 [node name="Hacker" parent="." unique_id=1239789849 instance=ExtResource("res://hacker.tscn")]
-position = Vector2(135, 337)
+position = Vector2(158, 285)
+
+[node name="BLOCK1" parent="." unique_id=763339387 instance=ExtResource("res://block_1.tscn")]
+position = Vector2(586, 334)
+
+[node name="BLOCK1-2" parent="." unique_id=1710587842 instance=ExtResource("res://block_1_2.tscn")]
+position = Vector2(190, 71)
+
+[node name="BLOCK2" parent="." unique_id=204868437 instance=ExtResource("res://block_2.tscn")]
+position = Vector2(293, 374)
+
+[node name="BLOCK2-1" parent="." unique_id=482299849 instance=ExtResource("res://block_2_1.tscn")]
+position = Vector2(416, 111)
+
+[node name="BLOCK1-3" parent="." unique_id=562940739 instance=ExtResource("res://block_1_3.tscn")]
+position = Vector2(732, 87)
+
+[node name="BLOCK1_4" parent="." unique_id=440963158 instance=ExtResource("res://block_1_4.tscn")]
+position = Vector2(-6, 346)
