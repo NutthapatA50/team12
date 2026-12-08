@@ -2,11 +2,14 @@
 
 [ext_resource type="Script" uid="uid://blgyhxrk1788f" path="res://world.gd" id="1_f3sb7"]
 [ext_resource type="Texture2D" uid="uid://cvuwwjs7q0hx6" path="res://img/SCENE.jpg" id="2_fj7yv"]
+[ext_resource type="PackedScene" uid="uid://4l0ehwgcfa2b" path="res://hacker.tscn" id="res://hacker.tscn"]
 
 [node name="MyWorld" type="Node2D" unique_id=1137961271]
 script = ExtResource("1_f3sb7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1597890546]
+position = Vector2(0, -70)
+scale = Vector2(0.14, 0.14)
 texture = ExtResource("2_fj7yv")
 centered = false
 
@@ -17,3 +20,6 @@ offset_right = 40.0
 offset_bottom = 23.0
 theme_override_font_sizes/font_size = 64
 text = "ラベル"
+
+[node name="Hacker" parent="." unique_id=1239789849 instance=ExtResource("res://hacker.tscn")]
+position = Vector2(135, 337)
