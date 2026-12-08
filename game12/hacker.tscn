@@ -4,9 +4,16 @@
 [ext_resource type="Texture2D" uid="uid://dl01d21u2n0m2" path="res://img/hacker.png" id="3_7m8fn"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3tyde"]
+radius = 34.0
+height = 94.0
+
 [node name="Hacker" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
 script = ExtResource("2_oa26p")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
-scale = Vector2(0.15, 0.15)
+scale = Vector2(0.12, 0.12)
 texture = ExtResource("3_7m8fn")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CapsuleShape2D_3tyde")
