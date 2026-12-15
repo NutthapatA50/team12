@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="godot_template"
+run/main_scene="uid://6o7fxp26ru0v"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [display]
@@ -23,6 +24,10 @@ window/stretch/aspect="expand"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/modify_tscn/plugin.cfg")
+
+[global_group]
+
+triangle=""
 
 [input]
 

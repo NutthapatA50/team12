@@ -1,8 +1,17 @@
 [gd_scene format=3 uid="uid://bp3n3ivev7mw8"]
 
+[ext_resource type="Script" uid="uid://d28d5gysdwq2x" path="res://block_2_1.gd" id="2_xxso2"]
 [ext_resource type="PackedScene" uid="uid://ceb450y715jhp" path="res://block_2.tscn" id="res://block_2.tscn"]
 
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_vcksb"]
+points = PackedVector2Array(-135, -110, 135, -110, 0, 120)
+
 [node name="BLOCK2-1" unique_id=1239789849 instance=ExtResource("res://block_2.tscn")]
+position = Vector2(79, -5)
+script = ExtResource("2_xxso2")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
 rotation = 3.1415927
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("ConvexPolygonShape2D_vcksb")

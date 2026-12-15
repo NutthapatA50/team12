@@ -13,3 +13,8 @@ func _physics_process(delta):
 		position.y = move_toward(position.y, top_y, SPEED * delta)
 	else:
 		position.y = move_toward(position.y, start_y, SPEED * delta)
+
+
+func _on_area_2d_area_entered(area):
+	if area.is_in_group("triangle"):
+		print("三角形に当たった！")
