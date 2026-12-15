@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://c4r1qyg17x2h1"]
 
+[ext_resource type="Script" uid="uid://dql3207xvsip6" path="res://block_1_3.gd" id="2_c88lu"]
 [ext_resource type="PackedScene" uid="uid://b7wvaa54aige3" path="res://block_1_2.tscn" id="res://block_1_2.tscn"]
 
 [node name="BLOCK1-3" unique_id=1239789849 instance=ExtResource("res://block_1_2.tscn")]
+script = ExtResource("2_c88lu")

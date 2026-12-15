@@ -8,7 +8,12 @@
 radius = 27.0
 height = 74.0
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7gb8t"]
+radius = 34.0
+height = 92.0
+
 [node name="Hacker" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+position = Vector2(1, 5)
 script = ExtResource("2_oa26p")
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
@@ -17,3 +22,10 @@ texture = ExtResource("3_7m8fn")
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
 shape = SubResource("CapsuleShape2D_3tyde")
+
+[node name="Area2D" type="Area2D" parent="." index="3" unique_id=696061516]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" index="0" unique_id=1886166350]
+shape = SubResource("CapsuleShape2D_7gb8t")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
