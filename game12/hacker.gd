@@ -3,7 +3,7 @@ extends Actor
 const SPEED = 300.0
 
 var start_y: float
-var top_y: float = 100.0
+var top_y: float = 120.0
 
 func _ready() -> void:
 	start_y = position.y
